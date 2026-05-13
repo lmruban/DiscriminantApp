@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DiscriminantApp/DiscriminantApp.csproj" />
+  <Project Path="DiscriminantLibrary/DiscriminantLibrary.csproj" />
+  <Project Path="DiscriminantTests/DiscriminantTests.csproj" />
+</Solution>
